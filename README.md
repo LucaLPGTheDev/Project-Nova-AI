@@ -38,3 +38,7 @@ Generated images must be saved inside their owning chat directory so cleanup is 
 5. Add model manager, storage quotas, cancellation, and thermal-aware safeguards.
 
 No claim of working offline AI inference is made until a model runtime is integrated and tested on the target device.
+
+## Build
+
+Android debug APK builds run through GitHub Actions on pushes to `feature/android-foundation`. Dependencies use Google's Maven Central mirror as a fallback for rate-limited Maven Central requests.

@@ -1,0 +1,16 @@
+.gradle/
+build/
+**/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+# Never commit model weights or generated output
+*.safetensors
+*.ckpt
+*.onnx
+*.gguf
+*.tflite
+*.pte
+models/
+generated/
